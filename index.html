@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blessed — приватный клиент для Minecraft 26.3</title>
+  <meta name="description" content="Blessed — приватный клиент для Minecraft 26.3 на Fabric: удобное меню, боевые модули, плавная графика, скрипты на Kotlin. Автовыдача ключа после оплаты, лаунчер с автообновлением.">
+  <meta name="theme-color" content="#090f18">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Blessed — приватный клиент для Minecraft 26.3">
+  <meta property="og:description" content="Удобное меню, боевые модули, плавная графика и автообновление. Скачать лаунчер и купить ключ.">
+  <meta property="og:image" content="assets/launcher.png">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/logo-1024.png">
+  <link rel="preload" href="fonts/Inter-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="fonts/InterDisplay-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true">
+    <div class="bg-glow bg-glow-a"></div>
+    <div class="bg-glow bg-glow-b"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Blessed — наверх">
+        <img class="brand-logo" src="assets/logo.png" width="34" height="34" alt="">
+        <span class="brand-name">BLESSED</span>
+        <span class="brand-tag">26.3 beta</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Основная навигация">
+        <a href="#features">Возможности</a>
+        <a href="#download">Скачать</a>
+        <a href="#pricing">Ключи</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="#download">Скачать</a>
+        <button class="nav-burger" id="navBurger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow hero-anim" style="--d:.05s"><span class="eyebrow-dot"></span>Minecraft 26.3 · Fabric 0.20.1</div>
+          <h1 class="hero-anim" style="--d:.12s">Приватный клиент <span class="grad">Blessed</span> для Minecraft</h1>
+          <p class="lead hero-anim" style="--d:.2s">Удобное меню, боевые модули, плавная графика и скрипты на Kotlin. Запуск в один клик, автообновление, автовыдача ключа после оплаты и понятная привязка к ПК.</p>
+          <div class="hero-cta hero-anim" style="--d:.28s">
+            <a class="btn btn-primary btn-lg" id="heroDownload" href="#download">Скачать лаунчер <span class="btn-sub">Windows · ~4 МБ</span></a>
+            <a class="btn btn-ghost btn-lg" href="#pricing">Купить ключ</a>
+          </div>
+          <ul class="hero-meta hero-anim" style="--d:.36s">
+            <li><b>1 ключ = 1 ПК</b><span>привязка по HWID</span></li>
+            <li><b>26.3 beta</b><span>актуальная версия</span></li>
+            <li><b>Windows 10/11</b><span>x64 · Java 25</span></li>
+            <li><b>Автовыдача</b><span>ключ сразу после оплаты</span></li>
+          </ul>
+        </div>
+        <div class="hero-visual hero-anim" style="--d:.22s">
+          <div class="window-glow" aria-hidden="true"></div>
+          <figure class="window">
+            <img src="assets/launcher.png" width="1024" height="580" alt="Окно лаунчера Blessed с карточкой версии 26.3 beta">
+          </figure>
+          <div class="float-chip chip-a"><span class="chip-dot"></span>Blessed Launcher</div>
+          <div class="float-chip chip-b">26.3 beta</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Возможности</span>
+          <h2>Всё нужное — в одном клиенте</h2>
+          <p>Blessed собран на Fabric и объединяет то, что обычно приходится собирать из десятка модов и скриптов.</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M8 9v11"/></svg>
+            </div>
+            <h3>Меню и ClickGUI</h3>
+            <p>Понятное меню, AltManager, HUD и настраиваемый ClickGUI — всё под рукой и без лишних движений.</p>
+          </article>
+          <article class="feature-card reveal" style="--rd:.06s">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5"/><path d="M12 1.5v4M12 18.5v4M1.5 12h4M18.5 12h4"/></svg>
+            </div>
+            <h3>Боевые модули</h3>
+            <p>KillAura, TriggerBot, ElytraTarget и Neural-ротация: гибкие настройки под свой стиль игры.</p>
+          </article>
+          <article class="feature-card reveal" style="--rd:.12s">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg>
+            </div>
+            <h3>Графика и оптимизация</h3>
+            <p>Плавная картинка и оптимизация клиента — больше FPS без возни с конфигами сторонних модов.</p>
+          </article>
+          <article class="feature-card reveal" style="--rd:.06s">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg>
+            </div>
+            <h3>Скрипты на Kotlin</h3>
+            <p>Пользовательские скрипты с компиляцией прямо в клиенте — автоматизируйте что угодно под себя.</p>
+          </article>
+          <article class="feature-card reveal" style="--rd:.12s">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.5-4.5L4 8"/><path d="M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.5 4.5L20 16"/><path d="M20 20v-4h-4"/></svg>
+            </div>
+            <h3>Автообновление</h3>
+            <p>Лаунчер сам проверяет манифест релиза, скачивает свежий клиент и сверяет контрольную сумму.</p>
+          </article>
+          <article class="feature-card reveal" style="--rd:.18s">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.2-2.8 7.2-7 9-4.2-1.8-7-4.8-7-9V6l7-3z"/><path d="M9 12l2 2 4-4.5"/></svg>
+            </div>
+            <h3>Защита и привязка</h3>
+            <p>Классы клиента зашифрованы и расшифровываются в памяти при запуске, а ключ привязан к вашему ПК.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOWNLOAD -->
+    <section id="download" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Скачать</span>
+          <h2>Установка за пару минут</h2>
+          <p>Лаунчер весит меньше 4 МБ — клиент и файлы Minecraft подгружаются при первом запуске.</p>
+        </div>
+        <div class="download-grid">
+          <div class="download-card reveal">
+            <div class="dl-head">
+              <img src="assets/logo.png" width="52" height="52" alt="" class="dl-logo">
+              <div>
+                <h3>Blessed Launcher</h3>
+                <p>Windows 10/11 x64 · версия 26.3 beta</p>
+              </div>
+            </div>
+            <a class="btn btn-primary btn-lg btn-block" id="downloadZip" href="#download" rel="noopener">Скачать Blessed-26.3-beta.zip</a>
+            <div class="dl-alt">
+              <a id="allReleases" href="#download" rel="noopener">Все релизы на GitHub</a>
+            </div>
+            <div class="dl-meta">
+              <span><i class="dot good"></i>Проверка SHA-256 при загрузке</span>
+              <span><i class="dot"></i>Без установки и лишних зависимостей</span>
+            </div>
+          </div>
+          <ol class="steps reveal" style="--rd:.08s">
+            <li>
+              <span class="step-num">1</span>
+              <div><h4>Скачайте и распакуйте архив</h4><p>Внутри <span class="mono">BlessedLauncher.exe</span>, <span class="mono">update.json</span> и папка <span class="mono">art</span>. Держите их вместе в одной папке.</p></div>
+            </li>
+            <li>
+              <span class="step-num">2</span>
+              <div><h4>Запустите BlessedLauncher.exe</h4><p>Клиент скачается с GitHub и проверится по контрольной сумме. Для игры нужна установленная Java 25.</p></div>
+            </li>
+            <li>
+              <span class="step-num">3</span>
+              <div><h4>Введите ключ и ник</h4><p>Ключ привяжется к этому ПК, срок подписки начнётся с первой активации.</p></div>
+            </li>
+            <li>
+              <span class="step-num">4</span>
+              <div><h4>Нажмите «Запустить»</h4><p>Лаунчер подготовит Fabric и моды и запустит Minecraft 26.3 под вашим ником.</p></div>
+            </li>
+          </ol>
+        </div>
+        <div class="req-note reveal">
+          <b>Что нужно:</b> Windows 10/11 x64, Java 25, около 1–2 ГБ свободного места и доступ к серверам Mojang / Fabric. Ник для игры вы задаёте сами при активации ключа.
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING / ORDERS -->
+    <section id="pricing" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Ключи · автовыдача</span>
+          <h2>Купить ключ Blessed</h2>
+          <p><b>Автовыдача:</b> выберите тариф и оставьте контакт — ключ сразу закрепляется за вашей заявкой. После подтверждения оплаты ключ автоматически появляется в блоке «Моя заявка» и сразу готов к вводу в лаунчере.</p>
+        </div>
+
+        <div id="noticeBox" class="notice hidden"></div>
+
+        <div class="pricing-layout">
+          <div class="pricing-main">
+            <div id="tariffs" class="tariffs" aria-live="polite">
+              <div class="tariff skeleton"></div>
+              <div class="tariff skeleton"></div>
+            </div>
+
+            <div class="contacts-card hidden" id="contactsCard">
+              <div class="contacts-title">Связь с нами</div>
+              <div id="contactsList" class="contacts-list"></div>
+            </div>
+
+            <div class="buy-card" id="buyCard">
+              <div class="buy-head">
+                <div>
+                  <h3>Оформление заявки</h3>
+                  <p>После отправки ключ закрепляется за вашей заявкой, а мы сразу получаем её в Telegram. Оплатите заказ способом из контактов — после подтверждения оплаты ключ автоматически появится в блоке «Моя заявка».</p>
+                </div>
+                <div class="picked-tariff" id="pickedTariff"><span>Тариф не выбран</span></div>
+              </div>
+              <form id="orderForm" novalidate>
+                <input class="hp" type="text" name="website" id="hpWebsite" tabindex="-1" autocomplete="off" aria-hidden="true">
+                <div class="form-row">
+                  <label class="field field-type">
+                    <span>Способ связи</span>
+                    <select id="contactType" name="contactType">
+                      <option value="telegram">Telegram</option>
+                      <option value="discord">Discord</option>
+                      <option value="email">Email</option>
+                      <option value="other">Другое</option>
+                    </select>
+                  </label>
+                  <label class="field field-grow">
+                    <span id="contactLabel">Telegram для связи</span>
+                    <input id="contact" name="contact" type="text" maxlength="80" placeholder="@username" autocomplete="off" spellcheck="false" required>
+                  </label>
+                </div>
+                <label class="field">
+                  <span>Комментарий <em>необязательно</em></span>
+                  <textarea id="note" name="note" rows="2" maxlength="300" placeholder="Например, удобное время для связи или вопрос"></textarea>
+                </label>
+                <div class="form-foot">
+                  <div class="form-hint" id="formHint">Автовыдача — ключ появится здесь сразу после подтверждения оплаты.</div>
+                  <button type="submit" class="btn btn-primary btn-lg" id="submitOrder" disabled>Оформить заявку</button>
+                </div>
+                <div class="form-error hidden" id="orderError" role="alert"></div>
+              </form>
+            </div>
+          </div>
+
+          <aside class="order-side">
+            <div class="order-card" id="orderCard">
+              <h3>Моя заявка</h3>
+              <p class="order-sub">Введите номер заявки вида <span class="mono">BL-XXXX-XXXX</span>, чтобы проверить статус и забрать ключ. Статус обновляется автоматически.</p>
+              <form id="lookupForm" class="lookup-form" novalidate>
+                <input id="lookupId" type="text" placeholder="BL-XXXX-XXXX" maxlength="16" autocomplete="off" spellcheck="false" aria-label="Номер заявки">
+                <button class="btn" type="submit" id="lookupBtn">Проверить</button>
+              </form>
+              <div id="lookupError" class="form-error hidden" role="alert"></div>
+              <div id="orderResult" class="order-result hidden" aria-live="polite"></div>
+            </div>
+
+            <div class="activate-card">
+              <h3>Как активировать ключ</h3>
+              <ol class="mini-steps">
+                <li>Скачайте архив и запустите <span class="mono">BlessedLauncher.exe</span>.</li>
+                <li>Введите ключ <span class="mono">BLESSED-XXXX-XXXX-XXXX</span> и свой ник.</li>
+                <li>Нажмите «Активировать» — ключ привяжется к этому ПК.</li>
+              </ol>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">FAQ</span>
+          <h2>Частые вопросы</h2>
+        </div>
+        <div class="faq-list">
+          <details class="reveal" open>
+            <summary>Как купить ключ?</summary>
+            <div><p>Выберите тариф, оставьте контакт для связи и отправьте заявку. Ключ сразу закрепляется за вашей заявкой. Оплатите заказ способом из контактов — после подтверждения оплаты ключ автоматически появится на этой странице в блоке «Моя заявка» по номеру вашей заявки.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>Как работает автовыдача?</summary>
+            <div><p>При оформлении заявки ключ резервируется за вами на 30 минут, а заявка мгновенно приходит продавцу в Telegram с кнопкой «Выдать ключ». Как только оплата подтверждена, нажимается одна кнопка — и ключ сразу появляется в блоке «Моя заявка». Страница обновляет статус сама, перезагружать её не нужно.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>Куда вводить ключ?</summary>
+            <div><p>В лаунчере Blessed при первом запуске: поле «Ключ», ник и кнопка «Активировать». Формат ключа — <span class="mono">BLESSED-XXXX-XXXX-XXXX</span>, регистр и дефисы не важны.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>Что делать, если я сменил ПК?</summary>
+            <div><p>Ключ привязывается к одному компьютеру (HWID). Чтобы перенести его на другой ПК, напишите нам в контакты — сбросим привязку, срок подписки сохранится.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>Как считается срок подписки?</summary>
+            <div><p>Срок начинается с момента первой активации ключа в лаунчере и соответствует выбранному тарифу.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>Что нужно для запуска?</summary>
+            <div><p>Windows 10/11 x64, установленная Java 25 и доступ в интернет: лаунчер сам скачает клиент Blessed, Fabric и файлы Minecraft 26.3 с официальных серверов. Игра запускается под ником, который вы указали при активации ключа.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>Это безопасно?</summary>
+            <div><p>Лаунчер не требует установки, а классы клиента защищены от копирования и расшифровываются в памяти при запуске. Скачивайте файлы только по ссылкам с этой страницы.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>Остались вопросы?</summary>
+            <div><p>Напишите нам в контакты из раздела «Ключи» или оставьте заявку с комментарием — ответим и поможем с запуском.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#top" aria-label="Blessed — наверх">
+        <img class="brand-logo" src="assets/logo.png" width="30" height="30" alt="">
+        <span class="brand-name">BLESSED</span>
+        <span class="brand-tag">26.3 beta</span>
+      </a>
+      <nav class="footer-links" aria-label="Навигация в подвале">
+        <a href="#features">Возможности</a>
+        <a href="#download">Скачать</a>
+        <a href="#pricing">Ключи</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="footer-copy">© 2026 Blessed. Не связан с Mojang Studios или Microsoft.</div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
