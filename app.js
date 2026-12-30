@@ -4,7 +4,9 @@
   var cfg = window.BLESSED_CONFIG || {};
   var API = String(cfg.apiBase || '').replace(/\/+$/, '');
   var REPO = cfg.repo || 'sedove2017-glitch/blessed-client';
-  var ASSET_BASE = 'https://github.com/' + REPO + '/releases/latest/download/';
+  var ASSET_BASE = cfg.assetBase
+    ? String(cfg.assetBase).replace(/\/+$/, '') + '/'
+    : 'https://github.com/' + REPO + '/releases/latest/download/';
 
   var CONTACT_META = {
     telegram: { label: 'Telegram для связи', ph: '@username', hint: 'Например, @username или ссылка t.me/...' },
@@ -123,7 +125,7 @@
     $('heroDownload').href = zipUrl;
     $('downloadZip').href = zipUrl;
     $('allReleases').href = 'https://github.com/' + REPO + '/releases';
-    $('downloadZip').addEventListener('click', function () { toast('Загрузка архива начнётся с GitHub'); });
+    $('downloadZip').addEventListener('click', function () { toast('Загрузка архива началась'); });
   }
 
   // ---------- nav / reveal ----------
